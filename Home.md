@@ -1,4 +1,4 @@
-Light-weight rapid application development framework for PHP 8.
+ADIOS PHP is a light-weight rapid application development framework for PHP 8.
 
 Easy to use and completely free.
 
@@ -49,7 +49,7 @@ cd adios-app
 ./bin/build.sh
 ```
 
-![](/images/prototype-builder.png)
+![](/wiki/images/prototype-builder.png)
 
 This will create an ADIOS application based on the [simple-crm.json prototype](/documentation/prototype/examples/10-simple-crm.json) which you can further [customize](/getting-started.md).
 
