@@ -15,10 +15,10 @@ You can very easily create very complex forms, thanks to the **strong form templ
 And you can fully customize your application.
 
 ## Screenshots
-![](/images/dashboard.png)
+[[/images/dashboard.png]]
 **Sample dashboard in ADIOS app**
 
-![](/images/ui-form-complex.png)
+[[/images/ui-form-complex.png]]
 **Complex form for managing e-commerce product (taken from https://www.surikata.io)**
 
 ## Features
