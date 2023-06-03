@@ -15,10 +15,10 @@ You can very easily create very complex forms, thanks to the **strong form templ
 And you can fully customize your application.
 
 ## Screenshots
-![](images/dashboard.png)
+![](/images/dashboard.png)
 **Sample dashboard in ADIOS app**
 
-![](ui-form-complex.png)
+![](/images/ui-form-complex.png)
 **Complex form for managing e-commerce product (taken from https://www.surikata.io)**
 
 ## Features
@@ -49,11 +49,11 @@ cd adios-app
 ./bin/build.sh
 ```
 
-<img src="docs/Assets/images/prototype-builder.png" />
+![](/images/prototype-builder.png)
 
-This will create an ADIOS application based on the [simple-crm.json prototype](https://github.com/wai-blue/ADIOS/blob/main/docs/Prototype/examples/10-simple-crm.json) which you can further [customize](https://github.com/wai-blue/ADIOS/blob/main/docs/getting-started.md).
+This will create an ADIOS application based on the [simple-crm.json prototype](/documentation/prototype/examples/10-simple-crm.json) which you can further [customize](/getting-started.md).
 
-Interested? Read more in [docs/getting-started](docs/getting-started.md).
+Interested? Read more in [getting-started](/getting-started.md).
 
 ## Want to contribute?
 
