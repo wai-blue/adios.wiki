@@ -16,10 +16,10 @@ And you can fully customize your application.
 
 ## Screenshots
 
-![](docs/Assets/images/dashboard.png)
+![](images/dashboard.png)
 **Sample dashboard in ADIOS app**
 
-![](docs/Assets/images/ui-form-complex.png)
+![](ui-form-complex.png)
 **Complex form for managing e-commerce product (taken from https://www.surikata.io)**
 
 ## Features
