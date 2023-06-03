@@ -49,7 +49,7 @@ cd adios-app
 ./bin/build.sh
 ```
 
-![](/wiki/images/prototype-builder.png)
+![](images/prototype-builder.png)
 
 This will create an ADIOS application based on the [simple-crm.json prototype](/documentation/prototype/examples/10-simple-crm.json) which you can further [customize](/getting-started.md).
 
