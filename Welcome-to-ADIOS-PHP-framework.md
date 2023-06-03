@@ -15,7 +15,6 @@ You can very easily create very complex forms, thanks to the **strong form templ
 And you can fully customize your application.
 
 ## Screenshots
-
 ![](images/dashboard.png)
 **Sample dashboard in ADIOS app**
 
